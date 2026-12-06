@@ -5,10 +5,16 @@
     "license": "MIT",
     "keywords": [
         "laravel",
+        "laravel-package",
         "demo",
+        "demo-mode",
         "readonly",
+        "read-only",
         "filament",
-        "livewire"
+        "livewire",
+        "admin-panel",
+        "security",
+        "write-protection"
     ],
     "homepage": "https://github.com/malisahin89/laravel-demo-mode",
     "authors": [
