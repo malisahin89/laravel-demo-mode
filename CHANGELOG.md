@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.0] - 2026-12-06
 - Core: DemoModeManager, Facade, Contract, DemoModeException (JSON/HTML yanıt)
 - Eloquent koruması (create/update/delete/forceDelete/restore), `except_models`
 - `demo.readonly` route middleware
