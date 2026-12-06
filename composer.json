@@ -1,6 +1,6 @@
 {
     "name": "malisahin89/laravel-demo-mode",
-    "description": "Read-only demo mode for Laravel applications",
+    "description": "Turn any Laravel app into a safe, read-only demo with one .env switch. Blocks database writes, file uploads and destructive actions while login, browsing and search keep working. Zero-config Filament 4/5 and Livewire support.",
     "type": "library",
     "license": "MIT",
     "keywords": [
